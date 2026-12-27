@@ -102,6 +102,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0301-remove-invalid-parentheses) |
 | [1267-count-servers-that-communicate](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/1267-count-servers-that-communicate) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -279,6 +280,7 @@
 ## Tree
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -286,12 +288,14 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0079-word-search) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Geometry
