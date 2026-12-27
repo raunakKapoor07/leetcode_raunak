@@ -13,6 +13,7 @@
 | [0057-insert-interval](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0079-word-search) |
+| [0084-largest-rectangle-in-histogram](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0090-subsets-ii) |
 | [0119-pascals-triangle-ii](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0119-pascals-triangle-ii) |
 | [0135-candy](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0135-candy) |
@@ -350,6 +351,7 @@
 ## Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0084-largest-rectangle-in-histogram) |
 | [0402-remove-k-digits](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0678-valid-parenthesis-string) |
@@ -428,6 +430,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0084-largest-rectangle-in-histogram) |
 | [0402-remove-k-digits](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0496-next-greater-element-i) |
 | [0907-sum-of-subarray-minimums](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0907-sum-of-subarray-minimums) |
@@ -459,4 +462,8 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/1352-product-of-the-last-k-numbers) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
