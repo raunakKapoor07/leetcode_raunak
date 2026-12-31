@@ -76,6 +76,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0138-copy-list-with-random-pointer](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0138-copy-list-with-random-pointer) |
 | [0424-longest-repeating-character-replacement](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0424-longest-repeating-character-replacement) |
+| [0460-lfu-cache](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0525-contiguous-array) |
 | [0904-fruit-into-baskets](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0904-fruit-into-baskets) |
@@ -126,6 +127,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0025-reverse-nodes-in-k-group) |
 | [0138-copy-list-with-random-pointer](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0138-copy-list-with-random-pointer) |
+| [0460-lfu-cache](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0460-lfu-cache) |
 ## Recursion
 |  |
 | ------- |
@@ -472,6 +474,7 @@
 ## Design
 |  |
 | ------- |
+| [0460-lfu-cache](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0460-lfu-cache) |
 | [1352-product-of-the-last-k-numbers](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
@@ -481,4 +484,8 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0084-largest-rectangle-in-histogram) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0460-lfu-cache](https://github.com/raunakKapoor07/leetcode_raunak/tree/master/0460-lfu-cache) |
 <!---LeetCode Topics End-->
